@@ -1,0 +1,23 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+.container{
+  padding-top: 10px;
+  /* background-color: skyblue; */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+h1{
+  padding: 10px;
+  text-align: center;
+}
+
+
